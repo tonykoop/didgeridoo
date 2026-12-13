@@ -1,4 +1,8 @@
-# Didgeridoo — Engineering Documentation for a Stave-Built Wind Instrument
+# Didgeridoo
+
+[Explore the agave and driftwood builds](explorer.html) · [Compare 24 workbook keys](explorer.html#keyStudy)
+
+The two silent clips show agave stalks at TC Maker. The split and hollowed piece is Mississippi River driftwood. The stave calculations below describe a separate construction method.
 
 > *A 2013 acoustic study of stave-built didgeridoos across 25 musical keys, plus the engineering documentation, CAD work, and design brainstorming that has accumulated around it since.*
 
@@ -121,8 +125,7 @@ stations or reviewed parametric geometry.
 
 ## Starter Packet Surfaces
 
-Open `explorer.html` for a studio-facing overview of the current bare-bones
-packet. `site/index.html` redirects to that explorer until a fuller public
+Open the [workshop study](explorer.html) for the photographs, video and length model. `site/index.html` redirects to that explorer until a fuller public
 build-log site is ready.
 
 Core packet files:
